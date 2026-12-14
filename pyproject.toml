@@ -1,0 +1,20 @@
+[build-system]
+requires = ["hatchling>=1.26,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "rlm-monitor"
+version = "0.1.0"
+description = "Transcript replay environments for training sabotage monitors"
+requires-python = ">=3.12,<3.15"
+dependencies = []
+
+[project.optional-dependencies]
+# Only the offline LLM-judge annotation commands call the Anthropic API.
+annotate = ["anthropic==1.17.0"]
+
+[project.scripts]
+rlm-monitor = "rlm_monitor.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/rlm_monitor"]

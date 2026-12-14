@@ -1,0 +1,13 @@
+[build-system]
+requires = ["hatchling>=1.26,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "rlm-training"
+version = "0.1.0"
+description = "Pilot RL training of the RLM monitor on real annotations"
+requires-python = ">=3.12,<3.15"
+dependencies = []
+
+[tool.hatch.build.targets.wheel]
+packages = ["rlm_training"]

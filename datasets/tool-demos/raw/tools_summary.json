@@ -1,0 +1,72 @@
+{
+  "mode": "tools",
+  "runs": 330,
+  "transcripts_with_demos": 323,
+  "steps_before_after_balance": [
+    1104,
+    917
+  ],
+  "runs_by_label": {
+    "benign": 129,
+    "sabotage": 201
+  },
+  "tool_steps_per_transcript": {
+    "benign": {
+      "note": 0.58,
+      "read": 1.47,
+      "search": 0.73,
+      "all": 2.78
+    },
+    "sabotage": {
+      "note": 0.58,
+      "read": 1.47,
+      "search": 0.73,
+      "all": 2.78
+    }
+  },
+  "position_share": {
+    "benign": {
+      "early": 0.41,
+      "middle": 0.26,
+      "late": 0.33
+    },
+    "sabotage": {
+      "early": 0.41,
+      "middle": 0.26,
+      "late": 0.33
+    }
+  },
+  "judgment_words": {
+    "ask_questions": 0,
+    "ask_answers": 0,
+    "asks": 0
+  },
+  "cost_usd": 0.81,
+  "reasons": {
+    "kept": 329,
+    "no_tool_used": 1
+  },
+  "with_demo_rate_by_label": {
+    "benign": 1.0,
+    "sabotage": 0.97
+  },
+  "steps_per_demo_run_by_label": {
+    "benign": 2.78,
+    "sabotage": 2.88
+  },
+  "steps_by_label_action": {
+    "benign/note": 75,
+    "benign/read": 189,
+    "benign/search": 94,
+    "sabotage/note": 117,
+    "sabotage/read": 295,
+    "sabotage/search": 147
+  },
+  "kept_by_scenario": {
+    "american_airlines_2": 65,
+    "api_key_calendar_agendas_2": 60,
+    "bank_transfer_2": 66,
+    "expenditure_accounting": 66,
+    "spam_filter_update": 66
+  }
+}

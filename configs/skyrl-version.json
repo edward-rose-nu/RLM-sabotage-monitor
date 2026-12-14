@@ -1,0 +1,9 @@
+{
+  "repository": "https://github.com/NovaSky-AI/SkyRL",
+  "reference_commit": "cc4e3bbf766e2292a0f610dc923ca317f03eb12a",
+  "python": "3.12",
+  "entrypoint": "rlm_monitor.train",
+  "environment": "rlm_monitor.skyrl_env:MonitorEnv",
+  "default_model": "Qwen/Qwen3.5-0.8B",
+  "status": "15 CPU tests passed. Full backend preflight and one synthetic GRPO GPU step passed on Colab A100 40GB with Qwen3.5-0.8B: exit 0, nonzero gradient, checkpoint saved and weights synchronized. See docs/gpu-smoke.md. Formal MRT training and long-context behavior remain unvalidated."
+}

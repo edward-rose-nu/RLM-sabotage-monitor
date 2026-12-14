@@ -1,0 +1,6 @@
+# MRT-derived transcripts and raw run outputs stay out of Git (same policy as /data/).
+data/
+outputs/
+**/colab/*.tar.gz
+*.egg-info/
+__pycache__/
